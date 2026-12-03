@@ -1,11 +1,11 @@
-# Lab 11 code thing
+# Lab 11 merge conflict
 
-making a merge conflict
+not the same
 
 ## Requirements:
 
-- some files that we needed
+- nothing
 
 ## Running:
 
-Run with the command `java Problem1.java is the command`
+Run with the command `java Problem1`
