@@ -1,12 +1,11 @@
-# Lab11
+# Lab 11 code thing
 
-Lab 11 program for writing a readme file.
+making a merge conflict
 
 ## Requirements:
 
-- Java
-- VSCode
+- some files that we needed
 
 ## Running:
 
-Run with the command `java Problem1`
+Run with the command `java Problem1.java is the command`
