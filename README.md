@@ -1,10 +1,10 @@
 # Lab 11 merge conflict
 
-not the same
+not the same as enzos
 
 ## Requirements:
 
-- nothing
+- nothing to do
 
 ## Running:
 
